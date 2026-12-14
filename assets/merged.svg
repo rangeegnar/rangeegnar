@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="20" viewBox="0 0 70 20">
+  <style>
+    svg {color: #8250df}
+    @media (prefers-color-scheme:dark) {svg {color: #bc8cff}}
+  </style>
+  <g transform="translate(0 2)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+    <path d="M4 5v6M4 5Q4.5 8 10 8"/><circle cx="4" cy="3" r="1.8"/><circle cx="4" cy="13" r="1.8"/><circle cx="12" cy="8" r="1.8"/>
+  </g>
+  <text fill="currentColor" x="20" y="14.5" font-family="Arial,sans-serif" font-size="13" font-weight="500">Merged</text>
+</svg>

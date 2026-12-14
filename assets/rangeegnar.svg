@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="136" viewBox="0 0 408 136" role="img" aria-labelledby="title">
+  <title id="title">rangeegnar — two mirrored minds, one spark</title>
+  <style>
+    .pulse,.lift,.pop,.ray,.flash,.ember {animation-duration:4s;animation-iteration-count:infinite}
+    .pulse{animation-name:pulse}
+    @keyframes pulse{
+      0%,3%,24%,100%{transform:scale(1)}
+      6%{transform:scale(.67)}
+      9%{transform:scale(1.19)}
+      14%{transform:scale(.91)}
+    }
+    .lift{animation-name:lift;stroke-dasharray:26 112;stroke-dashoffset:26;opacity:0}
+    @keyframes lift{
+      0%,8%{opacity:0;stroke-dashoffset:26}
+      10%{opacity:1}
+      18%{opacity:.86}
+      20%,100%{opacity:0;stroke-dashoffset:-100}
+    }
+    .pop{animation-name:fall;opacity:0}
+    @keyframes fall{
+      0%,16%{opacity:0;transform:translateY(0)}
+      18%{opacity:1}
+      27%{opacity:.95}
+      38%,100%{opacity:0;transform:translateY(10px)}
+    }
+    .ray{animation-name:bloom;stroke-dasharray:39 120;stroke-dashoffset:40;animation-timing-function:cubic-bezier(.16,.47,.36,.97)}
+    @keyframes bloom{
+      0%,17%{stroke-dashoffset:39}
+      36%,100%{stroke-dashoffset:-100}
+    }
+    .flash{animation-name:flash}
+    @keyframes flash{
+      0%,16%{transform:scale(0)}
+      18%{transform:scale(.44)}
+      24%,100%{transform:scale(0)}
+    }
+    .later,.later *{animation-delay:.17s}
+    .extra,.extra *{animation-delay:.065s}
+    .ember{animation-name:ember;opacity:0}
+    @keyframes ember{
+      0%,8%{opacity:0;transform:translateY(-11px) scale(.5)}
+      10%{opacity:1}
+      15%{opacity:.9;transform:translateY(-24px) scale(1)}
+      23%,100%{opacity:0;transform:translateY(-31px) scale(.2)}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .fx{display:none}
+      .pulse{animation:none}
+    }
+  </style>
+  <!-- RANGE from rangeCode's three-row terminal banner. -->
+  <g transform="translate(0 84) scale(8)" fill="#4964dc" shape-rendering="crispEdges">
+    <path id="range" d="M0 0h4v1H0ZM5 0h4v1H5ZM10 0h3v1H10ZM15 0h4v1H15ZM20 0h3v1H20ZM0 1h1v1H0ZM3 1h1v1H3ZM5 1h1v1H5ZM8 1h1v1H8ZM10 1h1v1H10ZM13 1h1v1H13ZM15 1h1v1H15ZM20 1h1v1H20ZM0 2h1v1H0ZM3 2h1v1H3ZM5 2h1v1H5ZM8 2h1v1H8ZM10 2h1v1H10ZM13 2h1v1H13ZM15 2h1v1H15ZM17 2h2v1H17ZM20 2h3v1H20ZM0 3h3v1H0ZM5 3h4v1H5ZM10 3h1v1H10ZM13 3h1v1H13ZM15 3h1v1H15ZM18 3h1v1H18ZM20 3h1v1H20ZM0 4h1v1H0ZM2 4h2v1H2ZM5 4h1v1H5ZM8 4h1v1H8ZM10 4h1v1H10ZM13 4h1v1H13ZM15 4h4v1H15ZM20 4h3v1H20Z"/>
+    <use href="#range" fill="#e6941c" transform="translate(51 0) scale(-1 1)"/>
+  </g>
+  <g transform="translate(204 104)" fill="#fa4037">
+    <g class="pulse"><path id="spark" transform="scale(8)" d="M0-2.25C.23-.63 .51-.36 2.05 0 .51.36 .23.63 0 2.25-.23.63-.51.36-2.05 0-.51-.36-.23-.63 0-2.25Z"/></g>
+    <g class="fx">
+      <g transform="rotate(4)"><rect class="ember" x="-1.6" y="-1.6" width="3.2" height="3.2"/></g>
+      <g transform="rotate(161)"><rect class="ember" x="-1.3" y="-1.3" width="2.6" height="2.6"/></g>
+      <g transform="rotate(198)"><rect class="ember" x="-1.3" y="-1.3" width="2.6" height="2.6"/></g>
+    </g>
+  </g>
+  <g class="fx" fill="none" stroke="#fa4037" stroke-width="2.6">
+    <path class="lift" d="M204 102 Q193 49 146 42" pathLength="100"/>
+    <path class="lift later" d="M204 102 Q212 45 258 39" pathLength="100"/>
+    <path class="lift extra" d="M204 102 Q211 54 199 20" pathLength="100"/>
+    <g transform="translate(199 20) scale(.60)" class="extra">
+      <g class="pop">
+        <use href="#spark" class="flash" fill="#fa4037" stroke="none"/>
+    <g transform="rotate(2) scale(0.69)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(34.3) scale(1.04)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(76.9) scale(0.52)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(111.3) scale(1.18)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(142) scale(0.58)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(183.9) scale(1)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(220.5) scale(0.67)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(250.1) scale(1.09)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(290.6) scale(0.49)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(329.4) scale(1.15)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+      </g>
+    </g>
+    <g transform="translate(146 42)">
+      <g class="pop">
+        <use href="#spark" class="flash" fill="#fa4037" stroke="none"/>
+    <g transform="rotate(0) scale(0.69)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(30) scale(1.04)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(60) scale(0.52)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(90) scale(1.18)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(120) scale(0.58)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(150) scale(1)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(180) scale(0.67)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(210) scale(1.09)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(240) scale(0.49)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(270) scale(1.15)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(300) scale(0.63)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(330) scale(0.98)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+      </g>
+    </g>
+    <g transform="translate(258 39) scale(.83)" class="later">
+      <g class="pop">
+        <use href="#spark" class="flash" fill="#fa4037" stroke="none"/>
+    <g transform="rotate(10) scale(0.69)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(32) scale(1.04)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(64.4) scale(0.52)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(88.5) scale(1.18)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(108.9) scale(0.58)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(140.4) scale(1)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(166.8) scale(0.67)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(186.1) scale(1.09)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(216.3) scale(0.49)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(244.8) scale(1.15)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(263.8) scale(0.63)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(292.1) scale(0.98)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(322.5) scale(0.63)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+    <g transform="rotate(341.9) scale(1.14)"><path class="ray" d="M0 0V-26" pathLength="100"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

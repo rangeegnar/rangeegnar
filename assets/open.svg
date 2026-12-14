@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="20" viewBox="0 0 70 20">
+  <style>
+    svg {color: #1a7f37}
+    @media (prefers-color-scheme:dark) {svg {color: #3fb950}}
+  </style>
+  <g transform="translate(0 2)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+    <circle cx="3" cy="3" r="1.8"/><circle cx="3" cy="13" r="1.8"/><circle cx="13" cy="13" r="1.8"/><path d="M3 5v6M13 11V5Q13 3 11 3H8M10 1 8 3l2 2"/>
+  </g>
+  <text fill="currentColor" x="20" y="14.5" font-family="Arial,sans-serif" font-size="13" font-weight="500">Open</text>
+</svg>
