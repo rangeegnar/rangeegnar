@@ -2,8 +2,11 @@
 import json
 import os
 import re
+import time
 from html import escape
+from http.client import HTTPException
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -20,6 +23,30 @@ SUMMARIES = {
 }
 
 
+def fetch_page(request, page):
+    for attempt in range(1, 5):
+        delay = 5 * 2 ** (attempt - 1)
+        try:
+            with urlopen(request, timeout=30) as response:
+                data = json.load(response)
+            if data["incomplete_results"] or not data["items"]:
+                raise ValueError("Empty or incomplete search results")
+            print(f"Page {page}: {len(data['items'])} of {data['total_count']} PRs")
+            return data
+        except (OSError, HTTPException, ValueError) as error:
+            if isinstance(error, HTTPError):
+                if error.code not in (403, 408, 429) and error.code < 500:
+                    raise
+                retry_after = error.headers.get("Retry-After", "")
+                if retry_after.isdigit():
+                    delay = max(delay, int(retry_after))
+            print(f"Page {page}, attempt {attempt}/4 failed: {error}")
+            if attempt == 4 or delay > 60:
+                raise
+            print(f"Retrying in {delay}s")
+            time.sleep(delay)
+
+
 def search():
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "rangeegnar-profile"}
     if token := os.getenv("GH_TOKEN"):
@@ -29,10 +56,7 @@ def search():
     pulls = {}
     for page in range(1, 11):
         url = "https://api.github.com/search/issues?" + urlencode({**params, "page": page})
-        with urlopen(Request(url, headers=headers), timeout=30) as response:
-            data = json.load(response)
-        if data["incomplete_results"] or not data["items"]:
-            raise RuntimeError("Empty or incomplete response; keeping the current README")
+        data = fetch_page(Request(url, headers=headers), page)
         for pr in data["items"]:
             if pr["user"]["login"] != AUTHOR or pr["repository_url"] != f"https://api.github.com/repos/{REPO}":
                 raise ValueError("Unexpected PR source")
@@ -75,3 +99,6 @@ if __name__ == "__main__":
     after = update(before, render(search()))
     if after != before:
         README.write_text(after, encoding="utf-8", newline="\n")
+        print("Updated README contribution list")
+    else:
+        print("Contribution list unchanged")
