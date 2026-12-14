@@ -1,4 +1,4 @@
-name: Sync DeerFlow contributions
+name: Sync DeerFlow and OpenSandbox contributions
 
 on:
   schedule:
@@ -42,5 +42,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- README.md
-          git commit -m 'docs: refresh DeerFlow contributions'
+          git commit -m 'docs: refresh profile contributions'
           git push origin HEAD:main
