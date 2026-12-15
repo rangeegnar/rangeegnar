@@ -8,12 +8,6 @@
 
 <br>
 
-<p align="center">
-  <strong><a href="https://github.com/deer-flow/deerflow-extension-knowledge-suite">WeKnora Knowledge Suite</a></strong><br>
-  I built this extension to manage WeKnora knowledge bases directly in DeerFlow.<br>
-  It’s now hosted by the <a href="https://github.com/bytedance/deer-flow/issues/9155#issuecomment-7726603080">official DeerFlow organization</a> and available on <a href="https://pypi.org/project/deerflow-extension-knowledge-suite/">PyPI</a>.
-</p>
-
 <!-- contributions:start -->
 <p align="center"><strong>DeerFlow contributions</strong></p>
 
@@ -30,3 +24,5 @@
   <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3713">#3713</a> &nbsp; clean up temporary execd containers on startup failure
 </p>
 <!-- contributions:end -->
+
+<p align="center"><sub>My <a href="https://github.com/deer-flow/deerflow-extension-knowledge-suite">WeKnora Knowledge Suite</a> extension is now hosted by DeerFlow.</sub></p>
