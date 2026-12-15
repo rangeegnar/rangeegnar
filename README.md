@@ -8,6 +8,12 @@
 
 <br>
 
+<p align="center">
+  <strong><a href="https://github.com/deer-flow/deerflow-extension-knowledge-suite">WeKnora Knowledge Suite</a></strong><br>
+  I built this extension to manage WeKnora knowledge bases directly in DeerFlow.<br>
+  It’s now hosted by the <a href="https://github.com/bytedance/deer-flow/issues/9155#issuecomment-7726603080">official DeerFlow organization</a> and available on <a href="https://pypi.org/project/deerflow-extension-knowledge-suite/">PyPI</a>.
+</p>
+
 <!-- contributions:start -->
 <p align="center"><strong>DeerFlow contributions</strong></p>
 
