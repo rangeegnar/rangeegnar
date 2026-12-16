@@ -21,7 +21,8 @@
 <p align="center"><strong>OpenSandbox contributions</strong></p>
 
 <p align="center">
-  <img src="assets/merged.svg" alt="Merged" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3713">#3713</a> &nbsp; clean up temporary execd containers on startup failure
+  <img src="assets/merged.svg" alt="Merged" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3713">#3713</a> &nbsp; clean up temporary execd containers on startup failure<br>
+  <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3776">#3776</a> &nbsp; restore OSSFS mount references before starting Docker expiration timers
 </p>
 <!-- contributions:end -->
 
