@@ -22,6 +22,7 @@
 
 <p align="center">
   <img src="assets/merged.svg" alt="Merged" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3713">#3713</a> &nbsp; clean up temporary execd containers on startup failure<br>
+  <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3826">#3826</a> &nbsp; handle missing and timed-out OSSFS unmount helpers during Docker cleanup<br>
   <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3818">#3818</a> &nbsp; reconcile interrupted Docker egress sidecar pauses<br>
   <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3817">#3817</a> &nbsp; retry sandbox expiration when Docker container lookup times out<br>
   <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3776">#3776</a> &nbsp; cover shared OSSFS mount cleanup after sandbox expiration on restart
