@@ -15,6 +15,7 @@
   <img src="assets/merged.svg" alt="Merged" width="70" align="absmiddle">&nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9282">#9282</a> &nbsp; wait for follow-up config after successful replies<br>
   <img src="assets/merged.svg" alt="Merged" width="70" align="absmiddle">&nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9216">#9216</a> &nbsp; Fixed a race that could leave <code>/runs/wait</code> hanging.<br>
   <img src="assets/merged.svg" alt="Merged" width="70" align="absmiddle">&nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9063">#9063</a> &nbsp; Added chat and scheduled task status to the sidebar.<br>
+  <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9388">#9388</a> &nbsp; support Redis Cluster in RedisStreamBridge<br>
   <img src="assets/open.svg" alt="Open" width="70" align="absmiddle">&nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9256">#9256</a> &nbsp; Editable follow-up suggestions in the chat composer.
 </p>
 
